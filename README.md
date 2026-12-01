@@ -1,5 +1,7 @@
 # Java Service Validation · JUnit Testing
 
+[![Tests](https://github.com/kyledaviddejong-swe/java-service-tests/actions/workflows/tests.yml/badge.svg)](https://github.com/kyledaviddejong-swe/java-service-tests/actions/workflows/tests.yml)
+
 Three small Java services for managing contacts, tasks and appointments in memory. The project focuses on turning requirements into field validation and tests, including boundary values, rejected input, duplicate IDs and service operations.
 
 **Available here:** the full source, JUnit tests and a Maven build. **89 tests passed** with Java 17 and Maven.
