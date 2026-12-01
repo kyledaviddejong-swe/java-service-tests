@@ -22,5 +22,12 @@ jobs:
           distribution: temurin
           java-version: '17'
           cache: maven
+      - name: Install the verified Maven version
+        run: |
+          curl --fail --silent --show-error --location https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.11/apache-maven-3.9.11-bin.tar.gz -o "$RUNNER_TEMP/maven.tar.gz"
+          tar -xzf "$RUNNER_TEMP/maven.tar.gz" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/apache-maven-3.9.11/bin" >> "$GITHUB_PATH"
       - name: Run JUnit tests
-        run: mvn --batch-mode --no-transfer-progress test
+        run: |
+          mvn --version
+          mvn --batch-mode --no-transfer-progress test
